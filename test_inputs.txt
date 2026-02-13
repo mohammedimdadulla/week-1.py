@@ -1,0 +1,14 @@
+Test Case 1:
+Favorite Food: Pizza
+Favorite Color: Blue
+
+Test Case 2:
+Favorite Food: Biryani
+Favorite Color: Black
+
+Test Case 3 (Edge Case - Empty Input):
+Favorite Food: (Press Enter)
+Favorite Color: (Press Enter)
+
+Expected Behavior:
+Program should show error message and ask again.
